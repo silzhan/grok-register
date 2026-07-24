@@ -31,3 +31,12 @@ __pycache__/
 # Logs / runtime (should never be committed)
 *.log
 logs/
+
+# Deployment helpers
+wsl-*.sh
+
+# Config
+daemon.json
+
+# Outputs (credentials)
+outputs/
